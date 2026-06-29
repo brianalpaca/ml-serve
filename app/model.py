@@ -2,7 +2,7 @@ import csv
 import pickle
 import numpy as np
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, UTC
 from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -67,8 +67,19 @@ class JobDescClassifier:
         self._pipeline = pipeline
         self._classes = list(pipeline.classes_)
         self._cv_score = float(np.mean(scores))
-        self._version = "v1.0"
-        self._trained_at = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+        now = datetime.now(UTC)
+        self._trained_at = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        build_tag = now.strftime("%Y%m%d-%H%M%S")
+        # increment major counter if pickle already exists
+        build_num = 1
+        if MODEL_PATH.exists():
+            try:
+                with open(MODEL_PATH, "rb") as f:
+                    prev = pickle.load(f)
+                build_num = prev.get("build_num", 0) + 1
+            except Exception:
+                pass
+        self._version = f"v1.{build_num}-{build_tag}"
 
         with open(MODEL_PATH, "wb") as f:
             pickle.dump({
@@ -77,6 +88,7 @@ class JobDescClassifier:
                 "cv_score": self._cv_score,
                 "version": self._version,
                 "trained_at": self._trained_at,
+                "build_num": build_num,
             }, f)
 
         return len(texts)

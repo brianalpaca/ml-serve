@@ -52,8 +52,15 @@ jobs:
           docker run -d --name ml-serve -p 8000:8000 ml-serve:${{ github.sha }}
           sleep 15
           curl -sf http://localhost:8000/health | python -m json.tool
-          curl -sf -X POST http://localhost:8000/predict \
+          PRED=$(curl -sf -X POST http://localhost:8000/predict \
             -H "Content-Type: application/json" \
-            -d '{"text": "Build ML training pipelines with PyTorch and deploy models to production GPU infrastructure."}' \
+            -d '{"text": "Build ML training pipelines with PyTorch and deploy models to production GPU infrastructure."}')
+          echo "$PRED" | python -m json.tool
+          PID=$(echo "$PRED" | python -c "import sys,json; print(json.load(sys.stdin)['prediction_id'])")
+          curl -sf -X POST http://localhost:8000/feedback \
+            -H "Content-Type: application/json" \
+            -d "{\"prediction_id\": $PID, \"true_label\": \"ml_engineer\"}" \
             | python -m json.tool
+          curl -sf http://localhost:8000/analytics | python -m json.tool
+          curl -sf http://localhost:8000/metrics
           docker stop ml-serve
