@@ -1,0 +1,81 @@
+text,label
+"Design training and inference pipelines for deep learning models using PyTorch. Optimize models for production latency and memory constraints. Work with GPU clusters and distributed training infrastructure.",ml_engineer
+"ML Engineer for our ranking and recommendation team. Build models that serve 100M+ users daily. Implement online learning, feature stores, and A/B testing infrastructure. Python, Spark.",ml_engineer
+"Build ML platform infrastructure for experiment tracking, model versioning, and automated deployment. MLflow and Kubeflow experience required. Bridge research and production systems.",ml_engineer
+"Fine-tune large language models for domain-specific tasks. Implement LoRA, QLoRA and other PEFT techniques. Evaluate model quality and manage training on multi-GPU setups.",ml_engineer
+"Own the model lifecycle from prototype to production. Build CI/CD for ML systems, implement shadow deployment and canary rollouts. Monitor model performance and alert on drift detection.",ml_engineer
+"Design feature engineering pipelines and model serving APIs. Experience with real-time feature stores such as Feast or Tecton, vector databases, and low-latency inference required.",ml_engineer
+"ML Engineer specializing in NLP. Build text classification, NER, and embedding systems. Fine-tune transformers including BERT and LLaMA and deploy to production with sub-50ms latency.",ml_engineer
+"Responsible for model training infrastructure at scale. Distributed training with PyTorch DDP and FSDP. Optimize GPU utilization. Support research team with production-grade tooling.",ml_engineer
+"Build recommendation systems using collaborative filtering, content-based and hybrid approaches. Implement real-time serving and online learning. Experience with embeddings and retrieval systems.",ml_engineer
+"ML Engineer to build conversational AI systems. RAG pipeline design, prompt engineering, LLM orchestration with LangChain or LlamaIndex. Build evaluation frameworks for LLM outputs.",ml_engineer
+"Implement computer vision models for product detection and categorization. YOLOv8, ResNet, Vision Transformers. Data pipeline from annotation to inference. TensorRT optimization for edge.",ml_engineer
+"Build fraud detection ML systems using real-time scoring, model explainability with SHAP and LIME, handling class imbalance. Experience with graph neural networks and streaming data.",ml_engineer
+"MLOps engineer to maintain and improve our model deployment platform. Kubernetes, Docker, model registries, automated testing and rollback procedures for ML systems in production.",ml_engineer
+"Train and deploy speech recognition models. Whisper fine-tuning, custom acoustic models, audio preprocessing pipelines. Latency-optimized serving for mobile and edge devices.",ml_engineer
+"Build ML systems for search relevance. Learning-to-rank, semantic search with dense retrieval, re-ranking with cross-encoders. Evaluate with NDCG and MAP metrics.",ml_engineer
+"Machine learning engineer for time series forecasting. Prophet, LSTM, Temporal Fusion Transformers. Build automated forecasting pipelines for inventory and demand prediction.",ml_engineer
+"Implement multi-modal ML models combining text, image, and tabular data. Feature fusion techniques, pre-trained backbone fine-tuning, production serving with dynamic batching.",ml_engineer
+"Build and optimize embedding models for semantic similarity using sentence transformers and contrastive learning. Vector search at scale with approximate nearest neighbor indexes.",ml_engineer
+"ML Engineer on our data platform team. Build feature engineering infrastructure, maintain training data quality pipelines, implement data validation and monitoring for ML systems.",ml_engineer
+"Design reinforcement learning systems for pricing optimization. Contextual bandits, offline RL with historical data. Safety constraints and online evaluation with exploration strategies.",ml_engineer
+"Build scalable REST APIs with Python and FastAPI. Design microservices architecture, implement authentication with OAuth2 and JWT. PostgreSQL, Redis caching. API versioning and documentation.",software_engineer
+"Full-stack software engineer for our SaaS platform. React frontend with TypeScript, Python Django backend. GraphQL API design and third-party integrations. Test-driven development practices.",software_engineer
+"Backend engineer specializing in distributed systems. Design consensus protocols, build event-driven architectures with Kafka. Golang preferred. High throughput and low latency systems.",software_engineer
+"Software engineer for our data platform. Build ETL pipelines, design database schemas, optimize query performance. Python, SQL, Spark. Data warehousing experience with Snowflake or BigQuery.",software_engineer
+"Platform engineer to build internal developer tools and CLI applications using Python, Rust, or Go. Developer experience focus. Build abstractions over cloud infrastructure for engineering teams.",software_engineer
+"Mobile engineer for iOS and Android apps with React Native. Build performant cross-platform features, implement push notifications and deep linking. App Store deployment experience required.",software_engineer
+"Backend engineer for real-time systems. WebSocket implementation, pub-sub messaging, low-latency data processing. Node.js or Go. Experience with Redis Streams or similar technologies.",software_engineer
+"Software engineer to build payment processing infrastructure. PCI compliance, idempotent API design, reconciliation systems. High availability and fault tolerance are critical requirements.",software_engineer
+"Build and maintain web scraping and data collection infrastructure using Scrapy and Playwright. Rate limiting, distributed crawling at scale. Clean data pipeline into data warehouse.",software_engineer
+"API engineer to design and build developer-facing APIs. OpenAPI spec-first design, SDK generation, rate limiting, analytics dashboard. Python or Node.js with strong documentation skills.",software_engineer
+"Systems software engineer working on database internals. Storage engine optimization, query planning, indexing strategies. C++ experience preferred. Performance profiling and optimization.",software_engineer
+"Software engineer for search systems. Elasticsearch or OpenSearch, inverted indexes, relevance scoring. Build faceted search, autocomplete, and typo correction features at scale.",software_engineer
+"Build microservices for e-commerce checkout flow. Cart management, inventory reservation, payment processing integration. Saga pattern for distributed transactions. Java or Kotlin preferred.",software_engineer
+"Backend engineer for authentication and authorization platform. Implement RBAC, ABAC, SAML and OIDC integrations. Security-focused engineering with compliance requirements including SOC2 and GDPR.",software_engineer
+"Software engineer for data pipeline tooling. Build orchestration using Airflow or Prefect. Implement monitoring, alerting, and data quality checks. Python, SQL, and cloud storage required.",software_engineer
+"Build CLI tools and automation scripts for developer productivity using Bash, Python, and Go. Deep understanding of Unix systems, file systems, and process management. DevX focused role.",software_engineer
+"Backend engineer on our notification platform. Multi-channel delivery including email, SMS, push, and in-app. Template management, delivery tracking, unsubscribe handling. High volume systems.",software_engineer
+"Build document processing and OCR pipelines for PDF extraction, form recognition, and table parsing. Python, AWS Textract or similar. Structured data extraction from unstructured documents.",software_engineer
+"Implement gRPC services for our internal service mesh. Protocol Buffers schema design, service discovery, load balancing. Observability with OpenTelemetry. Golang or Python preferred.",software_engineer
+"Software engineer for configuration management systems. Build feature flag infrastructure, A/B testing framework, dynamic configuration delivery. High availability and eventual consistency patterns.",software_engineer
+"DevOps engineer to manage our AWS infrastructure with Terraform. ECS, RDS, ElastiCache, CloudFront, VPC design. Implement CI/CD with GitHub Actions. SRE practices and on-call rotation.",devops_cloud
+"Cloud engineer to architect multi-region AWS deployments. Auto Scaling, Route53, disaster recovery, cost optimization. CloudFormation or CDK preferred. Security hardening and compliance.",devops_cloud
+"Site Reliability Engineer for high-traffic platform. Implement SLOs and SLAs, error budgets. Incident management, post-mortems, runbooks. Kubernetes, Prometheus, and Grafana stack.",devops_cloud
+"Platform engineer to build internal Kubernetes platform. Helm charts, custom operators, cluster autoscaling. GitOps with ArgoCD or Flux. Developer self-service infrastructure automation.",devops_cloud
+"Build and maintain CI/CD pipelines for 50+ microservices. GitHub Actions, Jenkins, Docker build optimization. Automated testing gates, deployment strategies, and rollback automation.",devops_cloud
+"AWS cloud architect to lead migration from on-premise. Design network topology, IAM policies, data lake on S3. Cost modeling, Reserved Instance strategy, well-architected framework review.",devops_cloud
+"Infrastructure security engineer. Implement secrets management with Vault, network segmentation, WAF rules. AWS Security Hub, GuardDuty, Config Rules. SOC2 compliance automation.",devops_cloud
+"DataOps engineer for ML infrastructure. GPU cluster management on AWS with SageMaker and EC2 P-instances. S3 data versioning, training job orchestration with Step Functions or Kubeflow.",devops_cloud
+"Build observability platform using OpenTelemetry, Jaeger, Prometheus and Grafana. Centralized logging with ELK stack. Alerting strategy, PagerDuty integration, dashboard standards.",devops_cloud
+"DevSecOps engineer to embed security into delivery pipeline. SAST and DAST scanning, container vulnerability scanning, dependency auditing. SIEM integration. Policy as code with OPA.",devops_cloud
+"Cloud cost optimization engineer using FinOps practices. Rightsizing compute, Reserved Instances and Savings Plans analysis. Tagging enforcement, chargeback reporting. AWS Cost Explorer.",devops_cloud
+"Kubernetes platform engineer. Design multi-tenant cluster architecture, network policies, resource quotas. Persistent volume management. Upgrade strategy and cluster lifecycle management.",devops_cloud
+"Build disaster recovery and business continuity systems on AWS. Multi-AZ and multi-region replication, automated failover, recovery time objective under 15 minutes. Runbook automation.",devops_cloud
+"Terraform module developer for internal infrastructure catalog. Design reusable modules for VPC, ECS, RDS patterns. Policy enforcement with Sentinel or OPA. Atlantis for PR-based apply.",devops_cloud
+"Cloud migration specialist with AWS expertise. Assess on-prem workloads, design migration runbooks, execute lift-and-shift and re-platform projects. TCO analysis and stakeholder communication.",devops_cloud
+"MLOps platform engineer building AWS SageMaker pipelines. Model registry, endpoint management, A/B testing for ML. Integration with MLflow and DVC. Automated retraining triggers.",devops_cloud
+"Build and operate data streaming infrastructure. Apache Kafka on MSK, Schema Registry, Kafka Connect. Consumer lag monitoring, partition rebalancing, exactly-once delivery semantics.",devops_cloud
+"DevOps engineer for fintech platform. PCI DSS compliant infrastructure on AWS. Encryption at rest and in transit, audit logging, penetration testing facilitation. Change management.",devops_cloud
+"Cloud engineer to implement landing zone on AWS Organizations. Account vending, SCP policies, centralized logging, security guardrails. AWS Control Tower or custom implementation.",devops_cloud
+"Build container platform on EKS. Cluster provisioning with eksctl, node group management, add-ons including VPC CNI and EBS CSI. Integrate with AWS IAM via IRSA. Upgrade playbooks.",devops_cloud
+"Data scientist to build statistical models for customer churn prediction. Logistic regression, gradient boosting, survival analysis. A/B test design and causal inference. Python and SQL.",data_scientist
+"Apply machine learning to pricing optimization. Build models from historical transaction data. Bayesian methods, reinforcement learning for dynamic pricing. Business stakeholder communication.",data_scientist
+"Data scientist for marketing analytics. Multi-touch attribution modeling, customer lifetime value prediction, segmentation with clustering algorithms. SQL, Python, Tableau for stakeholder reports.",data_scientist
+"NLP data scientist building text analytics products. Topic modeling, sentiment analysis, entity extraction. Annotate and curate training datasets. Collaborate with product and engineering teams.",data_scientist
+"Build predictive models for credit risk assessment. Logistic regression, decision trees, scorecard development. Model validation and regulatory compliance with SR 11-7. Explainability required.",data_scientist
+"Data scientist for growth team. Experiment design, power analysis, statistical hypothesis testing. Analyze user behavior funnels and identify conversion optimization opportunities. Strong SQL.",data_scientist
+"Apply ML to supply chain optimization. Demand forecasting, inventory optimization, supplier risk scoring. Time series models and simulation. Communicate findings to operations leadership.",data_scientist
+"Healthcare data scientist. Build predictive models for patient outcomes, readmission risk, disease progression. Work with EHR data and claims data. Clinical domain knowledge a plus.",data_scientist
+"Data scientist to analyze large-scale user behavior. Cohort analysis, retention modeling, feature usage analytics. Build executive dashboards and deliver weekly business insights. Python, SQL, dbt.",data_scientist
+"Research data scientist for recommendation systems. Collaborative filtering, matrix factorization, session-based recommendations. Offline and online evaluation methods. Publish internal research.",data_scientist
+"Data scientist on ad products team. Bid optimization models, auction dynamics, budget pacing algorithms. Causal inference for ad effectiveness measurement. Petabyte-scale data processing.",data_scientist
+"Build anomaly detection systems for fraud prevention. Unsupervised methods including Isolation Forest and Autoencoder, supervised ensemble models. Real-time scoring. Reduce false positives.",data_scientist
+"Data scientist for HR analytics. Predict employee attrition, build skills taxonomy, analyze pay equity. Survey data analysis. Sensitive data governance and ethical AI considerations required.",data_scientist
+"Geospatial data scientist. Analyze location data, build POI visit prediction models, spatial clustering algorithms. Python with GeoPandas and Shapely, QGIS. Privacy-preserving techniques.",data_scientist
+"Social science data scientist. Design natural experiments, implement propensity score matching, analyze policy interventions at scale. Causal ML with DoWhy and EconML. Research publications.",data_scientist
+"Data scientist to build product recommendation models. Item embeddings, user preference modeling, diversity and novelty optimization. Work with real-time feature pipelines and ranking systems.",data_scientist
+"Sports analytics data scientist. Player performance modeling, injury prediction, game simulation models. Video tracking data analysis. Communicate complex findings to coaches and management.",data_scientist
+"Environmental data scientist analyzing sensor and satellite data. Time series forecasting, spatial interpolation, anomaly detection. Climate models, geospatial tools, Jupyter notebooks.",data_scientist
+"Data scientist for e-commerce. Predict purchase propensity, basket size, next-best-offer recommendations. Feature engineering from clickstream data. Own model from concept to production handoff.",data_scientist
+"Research scientist building novel ML algorithms. Publish papers, contribute to open-source projects. Implement and benchmark new approaches. PhD preferred but strong MS with publications considered.",data_scientist
